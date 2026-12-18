@@ -1,1 +1,16 @@
-{"beta":true,"discord":"https://discord.gg/nWUPyPrwfg","downloads":{"android":"https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.2.1-beta/PoopTycoon0.2.1(beta).apk","html":"https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.2.1-beta/PoopTycoon0.2.1(beta).html","windows":"https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.2.1-beta/PoopTycoon0.2.1(beta)-Windows.zip"},"game":"Poop Tycoon","latestVersion":"0.2.1","notesEn":"Optional rewarded ads, fixed ad privacy settings button, toasts no longer stack.","notesPl":"Dobrowolne reklamy nagradzane, naprawiony przycisk ustawień prywatności reklam, komunikaty nie stackują się.","releaseUrl":"https://github.com/poopygamestudio/poop-tycoon/releases/tag/v0.2.1-beta","releasedAt":"2026-12-18","tag":"v0.2.1-beta"}
+{
+  "beta": true,
+  "discord": "https://discord.gg/nWUPyPrwfg",
+  "downloads": {
+    "android": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.2.1-beta/PoopTycoon0.2.1.beta.apk",
+    "html": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.2.1-beta/PoopTycoon0.2.1.beta.html",
+    "windows": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.2.1-beta/PoopTycoon0.2.1.beta.-Windows.zip"
+  },
+  "game": "Poop Tycoon",
+  "latestVersion": "0.2.1",
+  "notesEn": "Optional rewarded ads, fixed ad privacy settings button, toasts no longer stack.",
+  "notesPl": "Dobrowolne reklamy nagradzane, naprawiony przycisk ustawień prywatności reklam, komunikaty nie stackują się.",
+  "releaseUrl": "https://github.com/poopygamestudio/poop-tycoon/releases/tag/v0.2.1-beta",
+  "releasedAt": "2026-12-18",
+  "tag": "v0.2.1-beta"
+}
