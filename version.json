@@ -1,17 +1,15 @@
 {
-  "beta": true,
-  "discord": "https://discord.gg/nWUPyPrwfg",
+  "version": "0.3.1-beta",
+  "tag": "v0.3.1-beta",
+  "releaseUrl": "https://github.com/poopygamestudio/poop-tycoon/releases/tag/v0.3.1-beta",
   "downloads": {
-    "android": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.3.0-beta/PoopTycoon0.3.0.beta.apk",
-    "html": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.3.0-beta/PoopTycoon0.3.0.beta.html",
-    "windows": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.3.0-beta/PoopTycoon0.3.0.beta.-Windows.zip"
+    "apk": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.3.1-beta/PoopTycoon0.3.1.beta.apk",
+    "html": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.3.1-beta/PoopTycoon0.3.1.beta.html",
+    "windows": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.3.1-beta/PoopTycoon0.3.1.beta.-Windows.zip"
   },
-  "game": "Poop Tycoon",
-  "latestVersion": "0.3.0",
-  "notesEn": "New events (incl. poop tornado), worlds and places, kawaii world, separate helpers/stats per world, polished skins, settings with light/dark theme.",
-  "notesPl": "Nowe eventy (m.in. tornado gówna), światy i miejsca, świat kawaii, osobni pomocnicy i statystyki per świat, podrasowane skiny, ustawienia z motywem jasnym/ciemnym.",
-  "releaseUrl": "https://github.com/poopygamestudio/poop-tycoon/releases/tag/v0.3.0-beta",
-  "releasedAt": "2026-12-18",
-  "tag": "v0.3.0-beta",
-  "version": "0.3.0-beta"
+  "notes": {
+    "pl": "Żywe tła wszystkich miejsc (sala lekcyjna z tablicą 2+2=kupa), prawdziwe zwierzęce pyszczki skinów i wielkie, wyraźne eventy z tornadem-lejem.",
+    "en": "Living backgrounds for every place (classroom with the 2+2=kupa blackboard), proper animal muzzles and big, clear events with a funnel tornado."
+  },
+  "discord": "https://discord.gg/nWUPyPrwfg"
 }
