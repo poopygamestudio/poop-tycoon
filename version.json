@@ -1,15 +1,15 @@
 {
-  "version": "0.3.1-beta",
-  "tag": "v0.3.1-beta",
-  "releaseUrl": "https://github.com/poopygamestudio/poop-tycoon/releases/tag/v0.3.1-beta",
+  "version": "0.3.2-beta",
+  "tag": "v0.3.2-beta",
+  "releaseUrl": "https://github.com/poopygamestudio/poop-tycoon/releases/tag/v0.3.2-beta",
   "downloads": {
-    "apk": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.3.1-beta/PoopTycoon0.3.1.beta.apk",
-    "html": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.3.1-beta/PoopTycoon0.3.1.beta.html",
-    "windows": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.3.1-beta/PoopTycoon0.3.1.beta.-Windows.zip"
+    "apk": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.3.2-beta/PoopTycoon0.3.2.beta.apk",
+    "html": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.3.2-beta/PoopTycoon0.3.2.beta.html",
+    "windows": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.3.2-beta/PoopTycoon0.3.2.beta.-Windows.zip"
   },
   "notes": {
-    "pl": "Żywe tła wszystkich miejsc (sala lekcyjna z tablicą 2+2=kupa), prawdziwe zwierzęce pyszczki skinów i wielkie, wyraźne eventy z tornadem-lejem.",
-    "en": "Living backgrounds for every place (classroom with the 2+2=kupa blackboard), proper animal muzzles and big, clear events with a funnel tornado."
+    "pl": "Więcej ładnych animacji wszędzie, świat kawaii zaczyna się od całkowitego zera (postęp świata 1 zachowany osobno) i customowe kible per świat.",
+    "en": "More pretty animations everywhere, the kawaii world starts from total zero (world 1 progress kept separately) and custom toilets per world."
   },
   "discord": "https://discord.gg/nWUPyPrwfg"
 }
