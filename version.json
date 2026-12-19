@@ -1,15 +1,15 @@
 {
-  "version": "0.4.0-beta",
-  "tag": "v0.4.0-beta",
-  "releaseUrl": "https://github.com/poopygamestudio/poop-tycoon/releases/tag/v0.4.0-beta",
+  "version": "0.4.1-beta",
+  "tag": "v0.4.1-beta",
+  "releaseUrl": "https://github.com/poopygamestudio/poop-tycoon/releases/tag/v0.4.1-beta",
   "downloads": {
-    "apk": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.4.0-beta/PoopTycoon0.4.0.beta.apk",
-    "html": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.4.0-beta/PoopTycoon0.4.0.beta.html",
-    "windows": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.4.0-beta/PoopTycoon0.4.0.beta.-Windows.zip"
+    "apk": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.4.1-beta/PoopTycoon0.4.1.beta.apk",
+    "html": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.4.1-beta/PoopTycoon0.4.1.beta.html",
+    "windows": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.4.1-beta/PoopTycoon0.4.1.beta.-Windows.zip"
   },
   "notes": {
-    "pl": "Prawdziwie płynna mimika (stopniowa przemiana twarzy), świat 3 Świąteczny od zera za 10 skinów kawaii + 1 Oc oraz customowe monety i kupki dla każdego świata.",
-    "en": "Truly smooth facial morphing, World 3 Christmas starting from zero for 10 Kawaii skins + 1 Oc, and custom coins and poops for every world."
+    "pl": "Animowane tornada i wszystkie eventy, prawdziwie płynna mimika klatka po klatce, poprawione grafiki (rolka papieru, rumieniec, muchy, dłonie, pomocnicy), wysadzenie kibla przy za mocnym parciu i pole na kod promocyjny w ustawieniach.",
+    "en": "Animated tornadoes and all events, truly smooth frame-by-frame facial expressions, fixed graphics (paper roll, blush, flies, hands, helpers), toilet explosion on over-straining and a promo code field in settings."
   },
   "discord": "https://discord.gg/nWUPyPrwfg"
 }
