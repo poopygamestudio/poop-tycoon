@@ -1,15 +1,15 @@
 {
-  "version": "0.3.3-beta",
-  "tag": "v0.3.3-beta",
-  "releaseUrl": "https://github.com/poopygamestudio/poop-tycoon/releases/tag/v0.3.3-beta",
+  "version": "0.4.0-beta",
+  "tag": "v0.4.0-beta",
+  "releaseUrl": "https://github.com/poopygamestudio/poop-tycoon/releases/tag/v0.4.0-beta",
   "downloads": {
-    "apk": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.3.3-beta/PoopTycoon0.3.3.beta.apk",
-    "html": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.3.3-beta/PoopTycoon0.3.3.beta.html",
-    "windows": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.3.3-beta/PoopTycoon0.3.3.beta.-Windows.zip"
+    "apk": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.4.0-beta/PoopTycoon0.4.0.beta.apk",
+    "html": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.4.0-beta/PoopTycoon0.4.0.beta.html",
+    "windows": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.4.0-beta/PoopTycoon0.4.0.beta.-Windows.zip"
   },
   "notes": {
-    "pl": "Płynna mimika twarzy bez nagłych przeskoków, celebracje osiągnięć ustawiane w kolejce i ciche sprawdzanie aktualizacji z powiadomieniem o nowej wersji.",
-    "en": "Smooth facial expressions with no instant snaps, queued achievement celebrations and a quiet update checker that notifies you about new versions."
+    "pl": "Prawdziwie płynna mimika (stopniowa przemiana twarzy), świat 3 Świąteczny od zera za 10 skinów kawaii + 1 Oc oraz customowe monety i kupki dla każdego świata.",
+    "en": "Truly smooth facial morphing, World 3 Christmas starting from zero for 10 Kawaii skins + 1 Oc, and custom coins and poops for every world."
   },
   "discord": "https://discord.gg/nWUPyPrwfg"
 }
