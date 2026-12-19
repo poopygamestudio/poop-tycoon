@@ -1,15 +1,15 @@
 {
-  "version": "0.3.2-beta",
-  "tag": "v0.3.2-beta",
-  "releaseUrl": "https://github.com/poopygamestudio/poop-tycoon/releases/tag/v0.3.2-beta",
+  "version": "0.3.3-beta",
+  "tag": "v0.3.3-beta",
+  "releaseUrl": "https://github.com/poopygamestudio/poop-tycoon/releases/tag/v0.3.3-beta",
   "downloads": {
-    "apk": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.3.2-beta/PoopTycoon0.3.2.beta.apk",
-    "html": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.3.2-beta/PoopTycoon0.3.2.beta.html",
-    "windows": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.3.2-beta/PoopTycoon0.3.2.beta.-Windows.zip"
+    "apk": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.3.3-beta/PoopTycoon0.3.3.beta.apk",
+    "html": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.3.3-beta/PoopTycoon0.3.3.beta.html",
+    "windows": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.3.3-beta/PoopTycoon0.3.3.beta.-Windows.zip"
   },
   "notes": {
-    "pl": "Więcej ładnych animacji wszędzie, świat kawaii zaczyna się od całkowitego zera (postęp świata 1 zachowany osobno) i customowe kible per świat.",
-    "en": "More pretty animations everywhere, the kawaii world starts from total zero (world 1 progress kept separately) and custom toilets per world."
+    "pl": "Płynna mimika twarzy bez nagłych przeskoków, celebracje osiągnięć ustawiane w kolejce i ciche sprawdzanie aktualizacji z powiadomieniem o nowej wersji.",
+    "en": "Smooth facial expressions with no instant snaps, queued achievement celebrations and a quiet update checker that notifies you about new versions."
   },
   "discord": "https://discord.gg/nWUPyPrwfg"
 }
