@@ -1,15 +1,1 @@
-{
-  "version": "0.4.1-beta",
-  "tag": "v0.4.1-beta",
-  "releaseUrl": "https://github.com/poopygamestudio/poop-tycoon/releases/tag/v0.4.1-beta",
-  "downloads": {
-    "apk": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.4.1-beta/PoopTycoon0.4.1.beta.apk",
-    "html": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.4.1-beta/PoopTycoon0.4.1.beta.html",
-    "windows": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.4.1-beta/PoopTycoon0.4.1.beta.-Windows.zip"
-  },
-  "notes": {
-    "pl": "Animowane tornada i wszystkie eventy, prawdziwie płynna mimika klatka po klatce, poprawione grafiki (rolka papieru, rumieniec, muchy, dłonie, pomocnicy), wysadzenie kibla przy za mocnym parciu i pole na kod promocyjny w ustawieniach.",
-    "en": "Animated tornadoes and all events, truly smooth frame-by-frame facial expressions, fixed graphics (paper roll, blush, flies, hands, helpers), toilet explosion on over-straining and a promo code field in settings."
-  },
-  "discord": "https://discord.gg/nWUPyPrwfg"
-}
+{"discord":"https://discord.gg/nWUPyPrwfg","downloads":{"apk":"https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.4.2-beta/PoopTycoon0.4.2.beta.apk","html":"https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.4.2-beta/PoopTycoon0.4.2.beta.html","windows":"https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.4.2-beta/PoopTycoon0.4.2.beta.-Windows.zip"},"notes":{"en":"Seasonal events every year automatically: Christmas, Easter, Halloween, New Year, Valentine's Day and April Fools — decorations, headwear and clickable reward items in all worlds.","pl":"Wydarzenia sezonowe co roku automatycznie: Boże Narodzenie, Wielkanoc, Halloween, Nowy Rok, Walentynki i Prima Aprilis — dekoracje, nakrycia głowy i klikalne przedmioty z nagrodą we wszystkich światach."},"releaseUrl":"https://github.com/poopygamestudio/poop-tycoon/releases/tag/v0.4.2-beta","tag":"v0.4.2-beta","version":"0.4.2-beta"}
