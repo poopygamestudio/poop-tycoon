@@ -1,0 +1,1 @@
+{"description":"Poop Tycoon — światowa topka (Cloudflare Worker + D1). Kod w leaderboard/.","devDependencies":{"wrangler":"^4.0.0"},"name":"poop-tycoon-topka","private":true,"scripts":{"build":"echo \"topka: brak kroku budowania\"","deploy":"wrangler deploy","test":"node --test leaderboard/test/topka.test.mjs"},"type":"module","version":"1.0.0"}
