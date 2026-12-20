@@ -1,1 +1,14 @@
-{"discord":"https://discord.gg/nWUPyPrwfg","downloads":{"apk":"https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.4.2-beta/PoopTycoon0.4.2.beta.apk","html":"https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.4.2-beta/PoopTycoon0.4.2.beta.html","windows":"https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.4.2-beta/PoopTycoon0.4.2.beta.-Windows.zip"},"notes":{"en":"Seasonal events every year automatically: Christmas, Easter, Halloween, New Year, Valentine's Day and April Fools — decorations, headwear and clickable reward items in all worlds.","pl":"Wydarzenia sezonowe co roku automatycznie: Boże Narodzenie, Wielkanoc, Halloween, Nowy Rok, Walentynki i Prima Aprilis — dekoracje, nakrycia głowy i klikalne przedmioty z nagrodą we wszystkich światach."},"releaseUrl":"https://github.com/poopygamestudio/poop-tycoon/releases/tag/v0.4.2-beta","tag":"v0.4.2-beta","version":"0.4.2-beta"}
+{
+  "version": "0.5.0-beta",
+  "tag": "v0.5.0-beta",
+  "releaseUrl": "https://github.com/poopygamestudio/poop-tycoon/releases/tag/v0.5.0-beta",
+  "downloads": {
+    "apk": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.5.0-beta/PoopTycoon0.5.0.beta.apk",
+    "html": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.5.0-beta/PoopTycoon0.5.0.beta.html",
+    "windows": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.5.0-beta/PoopTycoon0.5.0.beta.-Windows.zip"
+  },
+  "notes": {
+    "pl": "Światowa topka: zakładka Topka i nazwa gracza. Topka ruszy po wdrożeniu serwera i poprawce 0.5.1.",
+    "en": "Global leaderboard: Top tab and player name. It goes live after the server deploy and the 0.5.1 fix."
+  }
+}
