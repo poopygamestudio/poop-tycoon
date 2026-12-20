@@ -1,0 +1,21 @@
+# Poop Tycoon — światowa topka (Cloudflare Worker + D1)
+# Kopia konfiguracji do pracy lokalnej z folderu leaderboard/.
+# Przy wdrożeniu z GitHuba używany jest wrangler.toml z głównego
+# katalogu repo (dzięki temu "Root directory" na ekranie Cloudflare
+# zostaje puste). Przy zmianach edytuj oba pliki.
+
+name = "poop-tycoon-topka"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+workers_dev = true
+
+[observability]
+enabled = true
+
+# Baza D1. Celowo BEZ database_id: Wrangler przy pierwszym
+# `wrangler deploy` sam utworzy bazę o nazwie poop-tycoon-topka
+# i podepnie ją pod binding DB. Tabele też tworzą się same
+# przy pierwszym zapytaniu do API.
+[[d1_databases]]
+binding = "DB"
+database_name = "poop-tycoon-topka"
