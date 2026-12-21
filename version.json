@@ -1,15 +1,15 @@
 {
-  "version": "0.5.1-beta",
-  "tag": "v0.5.1-beta",
-  "releaseUrl": "https://github.com/poopygamestudio/poop-tycoon/releases/tag/v0.5.1-beta",
+  "discord": "https://discord.gg/nWUPyPrwfg",
   "downloads": {
-    "apk": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.5.1-beta/PoopTycoon0.5.1.beta.apk",
-    "html": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.5.1-beta/PoopTycoon0.5.1.beta.html",
-    "windows": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.5.1-beta/PoopTycoon0.5.1.beta.-Windows.zip"
+    "apk": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.5.2-beta/PoopTycoon0.5.2.beta.apk",
+    "html": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.5.2-beta/PoopTycoon0.5.2.beta.html",
+    "windows": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.5.2-beta/PoopTycoon0.5.2.beta.-Windows.zip"
   },
   "notes": {
-    "pl": "Światowa topka działa: wyniki synchronizują się z serwerem co 15 minut.",
-    "en": "The global leaderboard is live: scores sync with the server every 15 minutes."
+    "en": "Global leaderboard fixed: Refresh fetches fresh data without cache, your score syncs right after entering the game.",
+    "pl": "Naprawiona światowa topka: Odśwież pobiera świeże dane bez cache, wynik wysyła się od razu po wejściu do gry."
   },
-  "discord": "https://discord.gg/nWUPyPrwfg"
+  "releaseUrl": "https://github.com/poopygamestudio/poop-tycoon/releases/tag/v0.5.2-beta",
+  "tag": "v0.5.2-beta",
+  "version": "0.5.2-beta"
 }
