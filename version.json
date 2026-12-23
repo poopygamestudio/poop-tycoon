@@ -1,15 +1,15 @@
 {
   "discord": "https://discord.gg/nWUPyPrwfg",
   "downloads": {
-    "apk": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.5.2-beta/PoopTycoon0.5.2.beta.apk",
-    "html": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.5.2-beta/PoopTycoon0.5.2.beta.html",
-    "windows": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.5.2-beta/PoopTycoon0.5.2.beta.-Windows.zip"
+    "apk": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.6.0-beta/PoopTycoon0.6.0.beta.apk",
+    "html": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.6.0-beta/PoopTycoon0.6.0.beta.html",
+    "windows": "https://github.com/poopygamestudio/poop-tycoon/releases/download/v0.6.0-beta/PoopTycoon0.6.0.beta.-Windows.zip"
   },
   "notes": {
-    "en": "Global leaderboard fixed: Refresh fetches fresh data without cache, your score syncs right after entering the game.",
-    "pl": "Naprawiona światowa topka: Odśwież pobiera świeże dane bez cache, wynik wysyła się od razu po wejściu do gry."
+    "en": "New: premium currency (diamond poops, earned for free), premium shop and daily login rewards with a 7-day calendar.",
+    "pl": "Nowość: waluta premium (diamentowe kupki zdobywane za darmo), sklep premium i nagrody za codzienne logowanie z kalendarzem 7 dni."
   },
-  "releaseUrl": "https://github.com/poopygamestudio/poop-tycoon/releases/tag/v0.5.2-beta",
-  "tag": "v0.5.2-beta",
-  "version": "0.5.2-beta"
+  "releaseUrl": "https://github.com/poopygamestudio/poop-tycoon/releases/tag/v0.6.0-beta",
+  "tag": "v0.6.0-beta",
+  "version": "0.6.0-beta"
 }
